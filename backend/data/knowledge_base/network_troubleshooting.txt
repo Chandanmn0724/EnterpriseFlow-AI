@@ -1,0 +1,70 @@
+
+DOCUMENT: Network and VPN Troubleshooting Guide
+CATEGORY: IT Support
+VERSION: 1.0
+
+1. INTERNET CONNECTION ISSUES
+
+Symptoms:
+- Employee cannot access websites.
+- Internet connection shows disconnected.
+- Wi-Fi is connected but internet is unavailable.
+
+Troubleshooting steps:
+1. Check whether Wi-Fi is enabled.
+2. Verify that the employee is connected to the correct network.
+3. Disconnect and reconnect to Wi-Fi.
+4. Restart the computer if the issue continues.
+5. Check whether other websites are accessible.
+6. If the issue continues, contact the IT support team.
+
+2. VPN CONNECTION ISSUES
+
+Symptoms:
+- VPN client fails to connect.
+- Employee cannot access company resources remotely.
+- VPN connection disconnects frequently.
+
+Troubleshooting steps:
+1. Verify that the internet connection is working.
+2. Check whether the employee is using the correct VPN credentials.
+3. Confirm that the VPN client is installed and updated.
+4. Disconnect the existing VPN session.
+5. Restart the VPN client.
+6. Try connecting again.
+7. If the issue continues, contact IT support.
+
+3. DNS ISSUES
+
+Symptoms:
+- Websites cannot be opened using domain names.
+- Internet works for some applications but not others.
+
+Troubleshooting steps:
+1. Check the network connection.
+2. Open Command Prompt.
+3. Run ipconfig /flushdns.
+4. Try accessing the website again.
+5. If the issue continues, contact IT support.
+
+4. SLOW INTERNET CONNECTION
+
+Symptoms:
+- Websites load slowly.
+- Video calls experience interruptions.
+- File downloads take longer than expected.
+
+Troubleshooting steps:
+1. Check Wi-Fi signal strength.
+2. Disconnect unnecessary devices from the network.
+3. Close applications using high network bandwidth.
+4. Restart the router if permitted.
+5. Contact IT support if the issue continues.
+
+5. ESCALATION GUIDELINES
+
+Escalate the issue to the network support team when:
+- VPN connectivity continues to fail.
+- Multiple employees experience network problems.
+- DNS problems remain unresolved.
+- Internet connectivity is unavailable after basic troubleshooting.

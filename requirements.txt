@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+langchain
+langgraph
+langchain-google-genai
+langchain-chroma
+chromadb
+fastmcp
+rdflib
+pytest
+httpx
